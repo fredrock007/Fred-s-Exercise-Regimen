@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fred's Workout Structure</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#111; color:#fff; margin:0; padding:20px; }
+  h1, h2 { text-align:center; }
+  .section { background:#1c1c1c; margin:20px 0; padding:20px; border-radius:10px; }
+  .muscle-title { font-size:1.4rem; margin-bottom:10px; color:#4ec9ff; }
+  ul { list-style:none; padding-left:0; }
+  li { padding:8px 0; }
+  input[type="checkbox"] { margin-right:8px; transform:scale(1.3); }
+
+  /* Cute daily countdown timer */
+  #timer {
+    text-align:center;
+    margin-bottom:10px;
+    font-size:0.95rem;
+    color:#ffd27f;
+  }
+  #timer-label {
+    margin-bottom:4px;
+    opacity:0.9;
+  }
+  #countdown {
+    font-family:"Courier New", monospace;
+    background:#222;
+    padding:4px 10px;
+    border-radius:999px;
+    display:inline-block;
+    letter-spacing:0.1em;
+  }
+
+  /* Current date-time */
+  #currentDateTime {
+    text-align:center;
+    color:#9fe8ff;
+    margin-bottom:6px;
+    font-size:0.9rem;
+    opacity:0.95;
+  }
+</style>
+</head>
+<body>
+
+<!-- Display current date and time -->
+<div id="currentDateTime">Loading...</div>
+
+<!-- Daily reset countdown (resets every day at 00:00 UTC+2) -->
+<div id="timer">
+  <div id="timer-label">Time left today</div>
+  <span id="countdown">00:00:00</span>
+</div>
+
+<h1>Fred's Workout Structure</h1>
+
+<!-- ================== PUSH DAY ================== -->
+<div class="section">
+  <div class="muscle-title">PUSH DAY — Chest, Shoulders, Triceps</div>
+  <ul>
+    <li><input type="checkbox">Chest — Flat Bench Press — 10–16 reps</li>
+    <li><input type="checkbox">Chest — Incline Bench Press — 10–16 reps</li>
+    <li><input type="checkbox">Chest — Decline Bench Press — 10–16 reps</li>
+    <li><input type="checkbox">Chest — Dumbbell Flyes — 10–16 reps</li>
+
+    <li><input type="checkbox">Shoulders — Dumbbell Shoulder Press — 10–16 reps</li>
+    <li><input type="checkbox">Shoulders — Arnold Press — 10–16 reps</li>
+    <li><input type="checkbox">Side Delts — Lateral Raises — 10–16 reps</li>
+    <li><input type="checkbox">Front Delts — Front Raises — 10–16 reps</li>
+
+    <li><input type="checkbox">Triceps — Skull Crushers — 10–16 reps</li>
+    <li><input type="checkbox">Triceps — Close-Grip Bench Press — 10–16 reps</li>
+    <li><input type="checkbox">Triceps — Tricep Dips — 10–16 reps</li>
+    <li><input type="checkbox">Triceps — Close-Grip Push-Ups — 10–16 reps</li>
+  </ul>
+</div>
+
+<!-- ================== PULL DAY ================== -->
+<div class="section">
+  <div class="muscle-title">PULL DAY — Back, Traps, Biceps, Forearms</div>
+  <ul>
+    <li><input type="checkbox">Lats — Pull-Ups — 10–16 reps</li>
+    <li><input type="checkbox">Lats — Dumbbell Rows — 10–16 reps</li>
+    <li><input type="checkbox">Upper Back — EZ-Bar Rows — 10–16 reps</li>
+    <li><input type="checkbox">Back — Inverted Rows — 10–16 reps</li>
+
+    <li><input type="checkbox">Traps — Shrugs — 10–16 reps</li>
+    <li><input type="checkbox">Rear Delts — Raises — 10–16 reps</li>
+    <li><input type="checkbox">Upper Back — Face Pull Raises — 10–16 reps</li>
+    <li><input type="checkbox">Traps — Upright Rows — 10–16 reps</li>
+
+    <li><input type="checkbox">Biceps — EZ-Bar Curls — 10–16 reps</li>
+    <li><input type="checkbox">Biceps — Hammer Curls — 10–16 reps</li>
+    <li><input type="checkbox">Biceps — Alt Dumbbell Curls — 10–16 reps</li>
+    <li><input type="checkbox">Biceps — Chin-Ups (Close Grip) — 10–16 reps</li>
+
+    <li><input type="checkbox">Forearms — Reverse Curls — 10–16 reps</li>
+    <li><input type="checkbox">Forearms — Wrist Curls — 10–16 reps</li>
+    <li><input type="checkbox">Forearms — Hammer Holds — 30 sec</li>
+    <li><input type="checkbox">Forearms — Finger Curls — 10–16 reps</li>
+  </ul>
+</div>
+
+<!-- ================== LEG DAY ================== -->
+<div class="section">
+  <div class="muscle-title">LEG DAY — Quads, Hamstrings, Glutes, Calves</div>
+  <ul>
+    <li><input type="checkbox">Quads — Goblet Squats — 10–16 reps</li>
+    <li><input type="checkbox">Quads — Step-Ups — 10–16 reps</li>
+    <li><input type="checkbox">Quads — Bulgarian Split Squats — 10–16 reps</li>
+    <li><input type="checkbox">Quads — Wall Sit — 30–45 sec</li>
+
+    <li><input type="checkbox">Hamstrings — Romanian Deadlifts — 10–16 reps</li>
+    <li><input type="checkbox">Hamstrings — Dumbbell Deadlifts — 10–16 reps</li>
+    <li><input type="checkbox">Hamstrings — Single-Leg RDL — 10–16 reps</li>
+    <li><input type="checkbox">Hamstrings — Good Mornings — 10–16 reps</li>
+
+    <li><input type="checkbox">Glutes — Hip Thrusts — 10–16 reps</li>
+    <li><input type="checkbox">Glutes — Glute Bridges — 10–16 reps</li>
+    <li><input type="checkbox">Glutes — Dumbbell Lunges — 10–16 reps</li>
+    <li><input type="checkbox">Glutes — Frog Pumps — 10–16 reps</li>
+
+    <li><input type="checkbox">Calves — Standing Calf Raises — 10–16 reps</li>
+    <li><input type="checkbox">Calves — Seated Calf Raises — 10–16 reps</li>
+    <li><input type="checkbox">Calves — Single-Leg Raises — 10–16 reps</li>
+    <li><input type="checkbox">Calves — Pulses — 20–30 reps</li>
+  </ul>
+</div>
+
+<!-- ================== CORE DAY ================== -->
+<div class="section">
+  <div class="muscle-title">CORE — Abs, Obliques, Lower Back</div>
+  <ul>
+    <li><input type="checkbox">Abs — Crunches — 10–16 reps</li>
+    <li><input type="checkbox">Abs — Leg Raises — 10–16 reps</li>
+    <li><input type="checkbox">Abs — Reverse Crunches — 10–16 reps</li>
+    <li><input type="checkbox">Abs — Bicycle Crunches — 10–20 reps</li>
+    <li><input type="checkbox">Obliques — Russian Twists — 20 reps</li>
+    <li><input type="checkbox">Core — Plank — 30–60 sec</li>
+    <li><input type="checkbox">Core — Side Plank Left — 30–45 sec</li>
+    <li><input type="checkbox">Core — Side Plank Right — 30–45 sec</li>
+    <li><input type="checkbox">Abs — Mountain Climbers — 20–40 reps</li>
+    <li><input type="checkbox">Lower Back — Superman Holds — 20–30 sec</li>
+    <li><input type="checkbox">Lower Back — Back Extensions — 10–16 reps</li>
+  </ul>
+</div>
+
+<script>
+/* ==================== SOUTH AFRICA TIME (UTC+2) ==================== */
+function getSA() {
+  return new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Johannesburg" }));
+}
+
+/* ==================== DISPLAY CURRENT TIME ==================== */
+function updateDateTime() {
+  const sa = getSA();
+  const opts = {
+    weekday: 'short', year: 'numeric', month: 'short', day: 'numeric',
+    hour: '2-digit', minute: '2-digit', second: '2-digit'
+  };
+  document.getElementById('currentDateTime').textContent = sa.toLocaleString('en-GB', opts);
+}
+setInterval(updateDateTime, 1000);
+updateDateTime();
+
+/* ==================== COUNTDOWN TO MIDNIGHT (UTC+2) ==================== */
+function updateCountdown() {
+  const now = getSA();
+  const resetTime = new Date(now);
+  resetTime.setHours(24,0,0,0);
+  const diff = resetTime - now;
+  const sec = Math.floor(diff/1000);
+  const h = String(Math.floor(sec/3600)).padStart(2,'0');
+  const m = String(Math.floor((sec%3600)/60)).padStart(2,'0');
+  const s = String(sec%60).padStart(2,'0');
+  document.getElementById('countdown').textContent = `${h}:${m}:${s}`;
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+/* ==================== RESET CHECKLIST AT MIDNIGHT + LOG DAY ==================== */
+let lastDay = localStorage.getItem('lastDaySA') || "";
+const calendarLog = JSON.parse(localStorage.getItem('calendarLog') || "[]");
+
+function midnightCheck() {
+  const sa = getSA();
+  const today = sa.toISOString().split('T')[0];
+
+  if (today !== lastDay) {
+    if (lastDay !== "") {
+      calendarLog.push(lastDay);
+      localStorage.setItem('calendarLog', JSON.stringify(calendarLog));
+    }
+
+    document.querySelectorAll('input[type=\"checkbox\"]').forEach(cb => cb.checked = false);
+
+    lastDay = today;
+    localStorage.setItem('lastDaySA', today);
+  }
+}
+setInterval(midnightCheck, 2000);
+midnightCheck();
+</script>
+</body>
+</html>
